@@ -37,7 +37,7 @@ Atmospheric-humidity correction
         ↓
 Incoming-neutron-intensity correction
         ↓
-Dynamic Above-Ground Biomass (AGB) correction (when AGB is available)
+Dynamic Above-Ground Biomass(AGB) correction (when AGB is available)
         ↓
 Corrected neutron count N
         ↓
