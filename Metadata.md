@@ -1,5 +1,7 @@
 ## Metadata example
 
+The JSON file is the central description of a Petrichor run. The example below uses **USA011 — Santa Rita Creosote**.
+
 ```json
 {
   "project": {
