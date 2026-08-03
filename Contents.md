@@ -1,4 +1,4 @@
-## Content
+## Content of Wiki
 1. [About](#About)
 2. [CRNS theory](#crns-theory)
 3. [Metadata](#metadata)
