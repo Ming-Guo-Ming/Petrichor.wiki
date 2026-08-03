@@ -97,5 +97,3 @@ The numbers above belong to the example site. Do not copy them to another site w
 | `config.era5_land_strict` | / | Optional | `false` warns/falls back; `true` fails the site on an ERA5 error. |
 | `config.required_vars` | / | Recommended | Columns that must exist after permissible gap filling. |
 | `config.additional_vars` | / | Optional | Useful non-mandatory columns reported when present. |
-
-Application-wide conventions such as one header row, `TIMESTAMP`, `N`, particle density 2.65 g cm⁻³, AGB coefficient, and smoothing behaviour are defined in `src/processing.py`, not in each site JSON.
