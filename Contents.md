@@ -1,5 +1,5 @@
 ## Content
-1. [About](#about)
+1. [About](#About)
 2. [CRNS theory](#crns-theory)
 3. [Metadata](#metadata)
 4. [Data corrections](#data-corrections)
