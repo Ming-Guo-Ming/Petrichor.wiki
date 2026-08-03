@@ -1,5 +1,5 @@
 ## Content of Wiki
-1. [About](#About)
+1. [About](http://xgithub.com/Passionfruit-ming/Petrichor/wiki/About)
 2. [CRNS theory](#crns-theory)
 3. [Metadata](#metadata)
 4. [Data corrections](#data-corrections)
