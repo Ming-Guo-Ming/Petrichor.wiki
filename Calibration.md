@@ -1,5 +1,3 @@
-# Calibration
-
 ## What is calibration?
 
 Calibration adapts the neutron-to-soil-moisture transfer function to a specific site and detector. It uses field soil samples collected on one or more calibration dates together with corrected neutron counts from the same periods.
@@ -36,7 +34,7 @@ When `N0` in the site JSON is `null`, Petrichor:
 
 Multiple calibration dates should be included in the same calibration CSV. Do not create a separate site JSON or calibration file for each sampling date.
 
-## Calibration CSV
+## Calibration input file
 
 Recommended filenames:
 
