@@ -1,26 +1,37 @@
-## introduction
-Petrichor is a Python tool for converting **Cosmic-Ray Neutron Sensor (CRNS)** observations into corrected neutron counts and field-scale soil-moisture estimates. It provides one reproducible workflow for preparing time-series data, applying environmental corrections, calibrating the site-specific parameter `N0`, calculating soil moisture and uncertainty, performing quality control, and exporting tables, metadata, reports, and figures.
+## 1. What is Petrichor?
 
-> **Development status:** Petrichor is under active development. Bugs and scientific or software limitations may remain. Users must inspect warnings, configuration values, quality-control results, and diagnostic outputs before using the results in research or operational decisions.
+Petrichor is a command-line CRNS processing tool written in Python. One JSON file describes one site. The program reads the site time series and optional calibration/biomass data, constructs a continuous hourly dataset, applies corrections, calibrates or reuses `N0`, calculates soil moisture and sensing-depth products, and writes results under a site-specific output folder.
 
-![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)
-![Status](https://img.shields.io/badge/status-active%20development-orange.svg)
-![Contributions](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)
+Petrichor is not a sensor-data archive and does not replace expert knowledge of the station. It is a processing framework: the user remains responsible for input quality, units, metadata, calibration design, and scientific interpretation.
 
-## Motivation
+## 2. Why use Petrichor?
 
-Soil moisture affects runoff, evapotranspiration, vegetation, drought, flood generation, agriculture, and land–atmosphere exchange. Conventional in-situ probes can provide frequent observations but represent only a small volume of soil. Satellite products cover large regions but often have coarser spatial or temporal resolution and require ground validation.
+- **Consistent processing:** the same code path can be used for many stations.
+- **Beginner-oriented setup:** each site is controlled by one readable JSON file.
+- **Traceability:** correction factors, QC flags, parameters, and run metadata are exported.
+- **Automatic parameter handling:** missing `rc`, `beta_B`, `p0_ref`, `N0`, and `sm_max` can be calculated when the required information exists.
+- **Meteorological gap filling:** missing pressure, temperature, and relative humidity can be filled from ERA5-Land.
+- **Caching:** downloaded NMDB and ERA5-Land data can be reused.
+- **Batch mode:** a directory containing many sites can be processed with one command.
+- **Diagnostics:** tables, summaries, uncertainty values, and plots support review rather than presenting only a final soil-moisture series.
 
-CRNS occupies an important intermediate scale. A stationary sensor is passive and non-invasive and responds to hydrogen within a footprint extending tens to hundreds of metres, with a sensing depth that changes with water content. It therefore provides an area-integrated observation rather than a point measurement. CRNS has been used for soil-moisture monitoring, drought and irrigation studies, hydrological modelling, snow-water estimation, biomass research, and satellite/model evaluation.
+## 3. What can Petrichor do?
 
-Existing tools and networks—including COSMOS processing workflows, crspy, crspy-lite, and other research software—have made major contributions to the community. However, a new user can still face a complicated chain of metadata preparation, correction choices, calibration files, external services, and output interpretation. Different networks may also process similar measurements differently.
+Petrichor currently supports:
 
-Petrichor is designed to make that workflow easier to follow without hiding the scientific steps. Its main aims are to:
-
-- process different stations through a consistent workflow;
-- use a simple per-site JSON configuration;
-- discover clearly named input, calibration, and AGB files;
-- calculate missing site parameters when adequate information is available;
-- preserve intermediate correction factors and QC flags;
-- provide human-readable and machine-readable outputs;
-- support beginners while remaining transparent enough for scientific review.
+- timestamp parsing and hourly aggregation;
+- construction of a continuous hourly time axis;
+- live-time normalisation using `NET` when available;
+- missing-value replacement and relative-humidity screening;
+- ERA5-Land meteorological gap filling;
+- pressure correction;
+- atmospheric-water-vapour correction;
+- incoming-neutron-intensity correction using NMDB;
+- dynamic AGB correction from a separate time series;
+- site-specific `N0` calibration from one or more sampling dates;
+- Desilets or Köhli-style neutron-to-soil-moisture transfer functions;
+- automated QC and uncertainty estimation;
+- rolling soil-moisture smoothing;
+- effective sensing-depth estimates (`D86`);
+- full, daily, monthly, and yearly outputs;
+- diagnostic figures and a site summary report.
