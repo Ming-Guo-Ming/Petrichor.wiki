@@ -1,4 +1,4 @@
-## 1. Introduction
+## Introduction
 
 High-energy primary cosmic rays interact with atoms in the atmosphere and generate cascades of secondary particles, including neutrons. Near the land surface, fast and epithermal neutrons interact with the atmosphere, soil, vegetation, and other materials. Hydrogen is particularly effective at moderating neutrons because its nucleus has a similar mass to a neutron.
 
@@ -6,7 +6,7 @@ In most mineral soils, changing soil water is a major source of changing hydroge
 
 The sensor also responds to hydrogen outside liquid soil water—including atmospheric water vapour, lattice water, soil organic matter, snow, surface water, and vegetation. Neutron counts also change with atmospheric pressure and incoming cosmic-ray intensity. These effects explain why raw counts cannot be converted directly to soil moisture without correction and calibration.
 
-## 2. Applications of CRNS
+## Applications of CRNS
 
 CRNS is used in areas including:
 
@@ -22,7 +22,7 @@ CRNS is used in areas including:
 
 The measurement footprint and effective depth are not fixed. They depend on atmospheric and environmental conditions, especially water content. CRNS should therefore be interpreted as a weighted spatial measurement rather than the soil moisture at one point or one permanent depth.
 
-## 3. From neutron counts to soil moisture
+## From neutron counts to soil moisture
 
 The high-level transformation is:
 
@@ -56,3 +56,9 @@ Petrichor applies four correction components:
 4. **AGB correction** — accounts for neutron moderation by above-ground biomass when a valid AGB series is supplied.
 
 The corrected counts are related to soil moisture through a nonlinear transfer function containing the site-specific `N0` parameter and soil parameters such as bulk density, lattice water, and soil organic carbon.
+
+## Existing CRNS processing tools
+
+Petrichor builds on scientific methods developed by the wider CRNS community. Important existing resources include the COSMOS/COSMOS-Europe processing approaches, the open-source **crspy** package, **crspy-lite**.
+
+Petrichor does not claim that earlier tools are scientifically inadequate. Its focus is a compact, per-site, beginner-readable workflow that combines preprocessing, gap filling, correction, calibration, QC, export, and visualisation in one place.
