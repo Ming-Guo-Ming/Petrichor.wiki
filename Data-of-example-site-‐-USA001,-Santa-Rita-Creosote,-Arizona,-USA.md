@@ -22,7 +22,7 @@
 [timeseries_yearly_mean.csv](https://github.com/user-attachments/files/30675937/timeseries_yearly_mean.csv)
 
 ### figures
-<img width="3600" height="960" alt="factor_humidity" src="https://github.com/user-attachments/assets/68183f1b-15fb-47c2-a5c0-af2dc87f3448" />
+<img width="3600" height="360" alt="factor_humidity" src="https://github.com/user-attachments/assets/68183f1b-15fb-47c2-a5c0-af2dc87f3448" />
 
 <img width="3600" height="960" alt="factor_intensity" src="https://github.com/user-attachments/assets/d3310256-ae9f-46a0-9744-13646a3a8145" />
 
