@@ -57,19 +57,19 @@ The numbers above belong to the example site. Do not copy them to another site w
 
 | Field | Unit / format | Required? | Description and behaviour when absent |
 |---|---|---|---|
-| `project.output_dir` | path | Optional | Output root. Defaults to `output` when absent. |
-| `project.cache_dir` | path | Optional | Cache root for NMDB/ERA5. Defaults to `cache`. |
-| `site.site_id` | text | Recommended | Unique site name and output-folder name. Falls back to JSON filename. |
-| `site.country` | text | Optional | Used in reports and calibration figure naming. |
-| `site.timezone` | IANA name or UTC hours | Required for reliable ERA5 matching | Example `-7` or `America/Phoenix`. Missing values fall back to UTC. IANA names are preferred where daylight saving applies. |
-| `config.input_data_dir` | path | Optional | Directory searched for the main CSV; `.` means the JSON directory. |
-| `config.calib_data_dir` | path | Optional | Directory searched for calibration CSV; defaults to `.`. |
+| `project.output_dir` | / | Optional | Output root. Defaults to `output` when absent. |
+| `project.cache_dir` | / | Optional | Cache root for NMDB/ERA5. Defaults to `cache`. |
+| `site.site_id` | / | Recommended | Unique site name and output-folder name. Falls back to JSON filename. |
+| `site.country` | / | Optional | Used in reports and calibration figure naming. |
+| `site.timezone` | / | Required for reliable ERA5 matching | Example `-7` or `America/Phoenix`. Missing values fall back to UTC. IANA names are preferred where daylight saving applies. |
+| `config.input_data_dir` | / | Optional | Directory searched for the main CSV; `.` means the JSON directory. |
+| `config.calib_data_dir` | / | Optional | Directory searched for calibration CSV; defaults to `.`. |
 | `config.data_source` | `Local` / `url` | Recommended | Normal workflow is `Local`. URL mode requires `data_url`. |
 | `config.data_url` | URL | Conditional | Only needed for URL input mode. Empty for local files. |
-| `config.intensity_method` | text | Recommended | `mcjannet2023` is the recommended/current example; `hawdon2014` is also implemented. |
-| `config.missing_value` | list | Optional | Values converted to missing. Default behaviour recognises common sentinels; explicitly listing them is clearer. |
+| `config.intensity_method` | / | Recommended | `mcjannet2023` is the recommended/current example; `hawdon2014` is also implemented. |
+| `config.missing_value` | / | Optional | Values converted to missing. Default behaviour recognises common sentinels; explicitly listing them is clearer. |
 | `config.net_min_seconds` | s | Optional | Minimum valid `NET` for scaling to counts per hour; default 1800 s. |
-| `config.nmdb_station` | station code | Optional | Reference neutron monitor; default `JUNG`. Other monitors require correct reference metadata. |
+| `config.nmdb_station` | / | Optional | Reference neutron monitor; default `JUNG`. Other monitors require correct reference metadata. |
 | `config.a0` | dimensionless | Optional | Transfer-function coefficient; default 0.0808. |
 | `config.a1` | dimensionless | Optional | Transfer-function coefficient; default 0.372. |
 | `config.a2` | dimensionless | Optional | Transfer-function coefficient; default 0.115. |
@@ -90,10 +90,10 @@ The numbers above belong to the example site. Do not copy them to another site w
 | `config.accuracy` | fraction | Optional | Convergence target used in calibration weighting; default 0.01. |
 | `config.calib_start_time` | `HH:MM:SS` | Optional | Start of calibration-day neutron averaging window; default 09:00:00. |
 | `config.calib_end_time` | `HH:MM:SS` | Optional | End of calibration-day window; default 17:00:00. |
-| `config.era5_land_gapfill` | Boolean | Optional | Enables ERA5-Land gap filling; default behaviour is enabled. |
-| `config.era5_land_backend` | text | Optional | `timeseries` is preferred; monthly NetCDF is the fallback. |
-| `config.era5_land_strict` | Boolean | Optional | `false` warns/falls back; `true` fails the site on an ERA5 error. |
-| `config.required_vars` | list | Recommended | Columns that must exist after permissible gap filling. |
-| `config.additional_vars` | list | Optional | Useful non-mandatory columns reported when present. |
+| `config.era5_land_gapfill` | / | Optional | Enables ERA5-Land gap filling; default behaviour is enabled. |
+| `config.era5_land_backend` | / | Optional | `timeseries` is preferred; monthly NetCDF is the fallback. |
+| `config.era5_land_strict` | / | Optional | `false` warns/falls back; `true` fails the site on an ERA5 error. |
+| `config.required_vars` | / | Recommended | Columns that must exist after permissible gap filling. |
+| `config.additional_vars` | / | Optional | Useful non-mandatory columns reported when present. |
 
 Application-wide conventions such as one header row, `TIMESTAMP`, `N`, particle density 2.65 g cm⁻³, AGB coefficient, and smoothing behaviour are defined in `src/processing.py`, not in each site JSON.
