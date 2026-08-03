@@ -1,0 +1,61 @@
+## 1. Install Python dependencies
+
+Python 3.10 or later is recommended.
+
+```bash
+conda create -n petrichor python=3.10 -y
+conda activate petrichor
+python -m pip install numpy pandas matplotlib scipy beautifulsoup4
+```
+
+For ERA5-Land:
+
+```bash
+python -m pip install "cdsapi>=0.7.7" xarray netcdf4
+```
+
+## 2. Prepare the project directory
+
+```text
+petrichor/
+├── README.md
+├── src/
+├── input/
+│   └── USA011/
+│       ├── USA011.json
+│       ├── USA011.csv
+│       └── USA011_calibration.csv
+│       └── USA011_AGB.csv(optional)
+├── cache/
+└── output/
+```
+
+Add `USA011_AGB.csv` only when an AGB series exists.
+
+## 3. Run one site
+
+Open a terminal in the project root and run:
+
+```bash
+python -m src.main --site input/USA011/USA011.json
+```
+
+## 4. Run all sites
+
+```bash
+python -m src.main --site-dir input
+```
+
+Batch mode reports successes, failures, and sites still missing `N0`. A site failure does not automatically delete its output directory.
+
+## 5. Review the run
+
+At minimum:
+
+1. read every terminal warning;
+2. open `output/USA011/logs/site_summary.txt`;
+3. inspect `output/USA011/figures/quicklook.png`;
+4. check `QC_OK` and the four QC flags;
+5. inspect ERA5 fill flags and long gaps;
+6. check whether `SM` frequently equals 0 or `sm_max`;
+7. preserve the JSON, code version, and run date used for analysis.
