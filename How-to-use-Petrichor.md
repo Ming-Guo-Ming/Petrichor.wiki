@@ -32,9 +32,9 @@ petrichor/
 
 Add `USA011_AGB.csv` only when an AGB series exists.
 
-## 3. Run one site
+## 3. Run petrichor (one site)
 
-To run the code you need only 2 things: (i) Input time-series data from the CRNS, and (ii) a list of metadata variables. For information on the format and requirements of these please go to the wiki pages [Input file](https://github.com/Passionfruit-ming/Petrichor.wiki.git) and [Metadata](https://github.com/Passionfruit-ming/Petrichor.wiki.git) respectively. To then process and visualise your data simply open terminal and type:
+To run the code you need only 2 things: (i) Input file from the CRNS, and (ii) a list of metadata variables. For information on the format and requirements of these please go to the wiki pages [Input file](https://github.com/Passionfruit-ming/Petrichor.wiki.git) and [Metadata](https://github.com/Passionfruit-ming/Petrichor.wiki.git) respectively. To then process and visualise your data simply open terminal and type:
 
 Open a terminal in the project root and run:
 
@@ -42,7 +42,9 @@ Open a terminal in the project root and run:
 python -m src.main --site input/USA011/USA011.json
 ```
 
-## 4. Run all sites
+## 4. Run petrichor (all sites)
+
+All sites need at least one input file and one metadata file.
 
 ```bash
 python -m src.main --site-dir input
