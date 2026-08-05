@@ -34,7 +34,7 @@ Add `USA011_AGB.csv` only when an AGB series exists.
 
 ## 3. Run one site
 
-To run the code you need only 2 things: (i) Input time-series data from the CRNS, and (ii) a list of metadata variables. For information on the format and requirements of these please go to the wiki pages [Input Timeseries Data](https://github.com/Passionfruit-ming/Petrichor.wiki.git) and [Metadata Input]() respectively. To then process and visualise your data simply open terminal and type:
+To run the code you need only 2 things: (i) Input time-series data from the CRNS, and (ii) a list of metadata variables. For information on the format and requirements of these please go to the wiki pages [Input file](https://github.com/Passionfruit-ming/Petrichor.wiki.git) and [Metadata](https://github.com/Passionfruit-ming/Petrichor.wiki.git) respectively. To then process and visualise your data simply open terminal and type:
 
 Open a terminal in the project root and run:
 
