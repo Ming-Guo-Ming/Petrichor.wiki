@@ -41,7 +41,7 @@ Open a terminal in the project root and run:
 ```bash
 python -m src.main --site input/USA011/USA011.json
 ```
-**Note:** If you don't provide calibration file, you have to enter the 'N0' in metadate file otherwise petrichor can't calculate the SM.
+**Note:** If you don't provide calibration file, you have to enter the `N0` in metadate file otherwise petrichor can't calculate `SM`.
 ## 4. Run petrichor (all sites)
 
 All sites need at least one input file and one metadata file.
