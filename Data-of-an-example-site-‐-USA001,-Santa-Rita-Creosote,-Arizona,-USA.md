@@ -7,7 +7,8 @@
 
 [USA011.csv](https://github.com/user-attachments/files/30675844/USA011.csv)
 
-**Note:** The orginal input file of USA001 doesn't have any valid temperature, humidity or precipitation data. So ERA5_land gap filling function is required. [How to configure ERA5_land gap filling](https://github.com/Passionfruit-ming/Petrichor/wiki/How-to-use-Petrichor#additional-configuring-era5-land-gap-filling) 
+**Note:** The orginal input file of USA001 doesn't have any valid temperature, humidity or precipitation data. So ERA5_land gap filling function is required. You can refer to:[How to configure ERA5_land gap filling](https://github.com/Passionfruit-ming/Petrichor/wiki/How-to-use-Petrichor#additional-configuring-era5-land-gap-filling) .
+
 If you don't want to use this function you can put this file:
 [USA011_2010-06-03_2017-09-14_2m_dewpoint_temperature_2m_temperature.csv](https://github.com/user-attachments/files/30755679/USA011_2010-06-03_2017-09-14_2m_dewpoint_temperature_2m_temperature.csv)
 in `cache\era5_land_timeseries\` folder. Petrichor will read it automatically。
