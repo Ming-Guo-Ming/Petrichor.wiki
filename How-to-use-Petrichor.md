@@ -196,5 +196,3 @@ ERA5_FILLED_AH_1
 | Time-series backend fails and monthly downloads begin | This is the intended fallback when `era5_land_strict` is `false`. Read the preceding warning to identify the original failure. |
 | No download occurs | There may be no eligible meteorological gap, no valid neutron count at the missing hours, or a matching file may already exist in the cache. |
 | Some values remain missing | ERA5 returned no matching value, the local timestamp could not be matched, the row had no neutron count, or the request failed while non-strict mode allowed processing to continue. |
-
-The final repository should link here to the published USA011 example input file.
