@@ -1,6 +1,8 @@
 ## Input data
 [USA011.json](https://github.com/user-attachments/files/30754066/USA011.json)
 
+**Note**: In this json file all the parameters have been entered. If you want to try the function of Petrichor you can replace the value with `null`.
+
 [USA011_calibration.csv](https://github.com/user-attachments/files/30675843/USA011_calibration.csv)
 
 [USA011.csv](https://github.com/user-attachments/files/30675844/USA011.csv)
