@@ -64,7 +64,7 @@ At minimum:
 6. check whether `SM` frequently equals 0 or `sm_max`;
 7. preserve the JSON, code version, and run date used for analysis.
 
-## Configuring ERA5-Land gap filling
+## Additional: Configuring ERA5-Land gap filling
 
 Petrichor can use ERA5-Land to fill missing hourly air pressure, air temperature, and relative humidity. It fills only missing values on rows containing a valid neutron count; existing meteorological observations are never overwritten. Precipitation is not filled from ERA5-Land.
 
