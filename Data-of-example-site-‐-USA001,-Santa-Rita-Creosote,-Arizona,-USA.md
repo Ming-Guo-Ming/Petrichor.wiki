@@ -22,9 +22,9 @@
 [timeseries_yearly_mean.csv](https://github.com/user-attachments/files/30675937/timeseries_yearly_mean.csv)
 
 ### figures
-<img width="4500" height="1000" alt="quicklook" src="https://github.com/user-attachments/assets/f7c9365e-7f1f-4d6f-83fc-ea3e02316ef6" />
+<img width="4500" height="900" alt="quicklook" src="https://github.com/user-attachments/assets/f7c9365e-7f1f-4d6f-83fc-ea3e02316ef6" />
 
-<img width="3600" height="330" alt="factor_humidity" src="https://github.com/user-attachments/assets/68183f1b-15fb-47c2-a5c0-af2dc87f3448" />
+<img width="3600" height="300" alt="factor_humidity" src="https://github.com/user-attachments/assets/68183f1b-15fb-47c2-a5c0-af2dc87f3448" />
 
 <img width="3600" height="330" alt="factor_intensity" src="https://github.com/user-attachments/assets/d3310256-ae9f-46a0-9744-13646a3a8145" />
 
