@@ -5,7 +5,7 @@ Python 3.10 or later is recommended.
 ```bash
 conda create -n petrichor python=3.10 -y
 conda activate petrichor
-python -m pip install numpy pandas matplotlib scipy beautifulsoup4
+python -m pip install numpy pandas matplotlib scipy beautifulsoup4 timezonefinder
 ```
 
 For ERA5-Land:
