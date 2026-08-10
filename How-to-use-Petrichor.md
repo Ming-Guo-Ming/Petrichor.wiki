@@ -18,7 +18,6 @@ python -m pip install "cdsapi>=0.7.7" xarray netcdf4
 
 ```text
 petrichor/
-├── README.md
 ├── src/
 ├── input/
 │   └── USA011/
@@ -26,11 +25,8 @@ petrichor/
 │       ├── USA011.csv
 │       └── USA011_calibration.csv
 │       └── USA011_AGB.csv(optional)
-├── cache/
-└── output/
 ```
-
-Add `USA011_AGB.csv` only when an AGB series exists.
+Petrichor will rake care of the rest.
 
 ## 3. Run petrichor (one site)
 
