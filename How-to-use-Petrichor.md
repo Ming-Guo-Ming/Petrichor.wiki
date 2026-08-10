@@ -81,7 +81,7 @@ Dataset terms must be accepted manually by each user. An otherwise correct token
 
 ### 2. Create `.cdsapirc`
 
-On macOS or Linux, create a file named `.cdsapirc` in your home directory:
+On macOS or Linux, create a file named `.cdsapirc` in your home directory (not your project directory):
 
 ```text
 $HOME/.cdsapirc
