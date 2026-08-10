@@ -20,11 +20,11 @@ python -m pip install "cdsapi>=0.7.7" xarray netcdf4
 petrichor/
 ├── src/
 ├── input/
-│   └── USA011/
-│       ├── USA011.json
-│       ├── USA011.csv
-│       └── USA011_calibration.csv
-│       └── USA011_AGB.csv(optional)
+    └── USA011/
+        ├── USA011.json
+        ├── USA011.csv
+        └── USA011_calibration.csv
+        └── USA011_AGB.csv(optional)
 ```
 Petrichor will rake care of the rest.
 
