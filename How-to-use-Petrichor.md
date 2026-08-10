@@ -18,7 +18,7 @@ python -m pip install "cdsapi>=0.7.7" xarray netcdf4
 
 ```text
 petrichor/
-├── src/
+├── src/(All code)
 ├── input/
     └── USA011/
         ├── USA011.json
