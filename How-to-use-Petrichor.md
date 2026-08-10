@@ -26,7 +26,7 @@ petrichor/
         └── USA011_calibration.csv
         └── USA011_AGB.csv(optional)
 ```
-Petrichor will rake care of the rest.
+Petrichor will take care of the rest.
 
 ## 3. Run petrichor (one site)
 
